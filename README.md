@@ -16,3 +16,4 @@ This project predicts whether a student will Pass or Fail based on:
 ## Run
 
 python student_prediction.py
+Project created for Applied AI Module 11 Assignment.
